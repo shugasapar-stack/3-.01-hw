@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  padding: 10px 20px 20px 20px;
+  background-color: #ffffff;
+  color: #626161;
+}
+.right img {
+  width: 900px;
+}
+.headerr {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.headerr h1 {
+  margin: 0;
+  color: rgb(0, 0, 0);
+  font-size: 25px;
+}
+.plus {
+  font-size: 30px;
+  margin: 0;
+  cursor: pointer;
+}
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.all {
+  padding: 5px 10px;
+  background-color: #0f3529;
+  color: #c2e6c0;
+  border-radius: 10px;
+}
+.unread,
+.favs,
+.groups {
+  background-color: #cfcfcf;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.inputText {
+  background-color: #cecece;
+  border: 1px solid #8a8a8a;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.round {
+  background-color: #e1e1dc;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.sor {
+  display: flex;
+  gap: 10px;
+}
+h3 {
+  margin: 0;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+}
+.col p {
+  margin: 0;
+}
+.chats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 20px;
+}
+.new {
+  background-color: #afafaf;
+  border: 2px solid #303030;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0px 20px;
+  border-radius: 10px;
+  position: absolute;
+  z-index: 10;
+  top: 30px;
+  left: 390px;
+  display: none;
+}
+.new.active {
+  display: block;
+}
+.new h2 {
+  text-align: center;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  margin-bottom: 0;
+}
+.search2 {
+  width: 260px;
+  background-color: #dadada;
+  border: 1px solid #323232;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+.freq h4 {
+  margin: 0;
+  margin-bottom: 6px;
+  margin-left: 6px;
+  margin-top: 7px;
+}
+.contacts h4 {
+  margin: 0;
+  margin-bottom: 6px;
+  margin-top: 7px;
+  margin-left: 6px;
+}
+.a h4 {
+  margin: 0;
+  margin-bottom: 6px;
+  margin-left: 6px;
+  margin-top: 7px;
+}
+.col p {
+  margin: 0;
+}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <div class="headerr">
+          <h1>Chats</h1>
+          <div class="plus">+</div>
+          <div class="new">
+            <h2>New Chat</h2>
+            <input
+              placeholder="Search name or number"
+              type="text"
+              class="search2"
+            />
+            <div class="freq">
+              <h4>Frequently contacted</h4>
+              <div class="column">
+                <div class="sor">
+                  <div class="round"></div>
+                  <div class="col">
+                    <h3>Mom</h3>
+                    <p>Checkout these views!</p>
+                  </div>
+                </div>
+                <div class="sor">
+                  <div class="round"></div>
+                  <div class="col">
+                    <h3>Zane</h3>
+                    <p>WOW!</p>
+                  </div>
+                </div>
+                <div class="sor">
+                  <div class="round"></div>
+                  <div class="col">
+                    <h3>Keny</h3>
+                    <p>So excited to see you!</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contacts">
+              <h4>Contacts on WhatsApp</h4>
+              <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Jose</h3>
+                  <p>Whats up?</p>
+                </div>
+              </div>
+            </div>
+            <div class="a">
+              <h4>A</h4>
+              <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Mark Rogers</h3>
+                  <p>I can't go unfortunately.</p>
+                </div>
+              </div>
+              <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Amita</h3>
+                  <p>Hi</p>
+                </div>
+              </div>
+              <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Maya</h3>
+                  <p>Yes,ok</p>
+                </div>
+              </div>
+              <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Alice Whitman</h3>
+                  <p>Wow!Have great time.Enjoy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <input placeholder="Search" type="text" class="inputText" />
+        <div class="row">
+          <div class="all">All</div>
+          <div class="unread">Unread</div>
+          <div class="favs">Favourites</div>
+          <div class="groups">Groups</div>
+          <div class="groups">Groups</div>
+        </div>
+
+        <div class="chats">
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Mom</h3>
+              <p>Checkout these views!</p>
+            </div>
+          </div>
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Zane</h3>
+              <p>WOW!</p>
+            </div>
+          </div>
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Keny</h3>
+              <p>So excited to see you!</p>
+            </div>
+          </div>
+          <div class="sor">
+                <div class="round"></div>
+                <div class="col">
+                  <h3>Jose</h3>
+                  <p>Whats up?</p>
+                </div>
+          </div>
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Mark Rogers</h3>
+              <p>I can't go unfortunately.</p>
+            </div>
+          </div>
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Amita</h3>
+              <p>Hi</p>
+            </div>
+          </div>
+
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Maya</h3>
+              <p>Yes,ok</p>
+            </div>
+          </div>
+
+          <div class="sor">
+            <div class="round"></div>
+            <div class="col">
+              <h3>Alice Whitman</h3>
+              <p>Wow!Have great time.Enjoy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <img src="2026-02-02_05-59-03.png" />
+      </div>
+    </div>
+    <script>
+      const plus = document.querySelector(".plus");
+      const newChat = document.querySelector(".new");
+      plus.addEventListener("click", function () {
+        newChat.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
